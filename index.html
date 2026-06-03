@@ -2,338 +2,258 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ExtensionsOS Calculator - Salon Business Group</title>
-  <!-- SEO Meta Tags -->
-  <meta name="description" content="Calculate pricing for weft, tape-in, fusion, and toppers hair installations based on product and stylist level.">
-  <meta name="author" content="Salon Business Group">
-  
-  <!-- Google Fonts -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ExtensionsOS Calculator — Salon Business Group</title>
+  <meta name="description" content="Calculate pricing for weft, tape-in, fusion, and microlines hair extensions based on product and stylist level.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
-  
-  <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="app-viewport">
-    <!-- Main Application Container -->
-    <main class="app-container">
-      
-      <!-- Sticky Header -->
-      <header class="app-header">
-        <div class="header-left">
-          <button id="back-btn" class="icon-btn hidden" aria-label="Go back">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="19" y1="12" x2="5" y2="12"></line>
-              <polyline points="12 19 5 12 12 5"></polyline>
-            </svg>
-          </button>
-          <div class="logo-wrapper">
-            <img src="../Assets/logo.png" alt="SBG Salon Business Group" class="sbg-logo">
-          </div>
-        </div>
-        <div class="header-right">
-          <button class="icon-btn" aria-label="Settings">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="3"></circle>
-              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-            </svg>
-          </button>
-          <button class="icon-btn" aria-label="Sign out">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
-              <polyline points="16 17 21 12 16 7"></polyline>
-              <line x1="21" y1="12" x2="9" y2="12"></line>
-            </svg>
-          </button>
-        </div>
-      </header>
+<div class="app-viewport">
+  <main class="app-container">
 
-      <!-- Scrollable Main View Area -->
-      <div class="view-viewport">
-        
-        <!-- Screen 1: Dashboard -->
-        <section id="screen-dashboard" class="app-screen">
-          <div class="welcome-container">
-            <h1 class="welcome-title">Hey Eli Master, Choose a Calculator</h1>
-            <p class="welcome-subtitle">Select the tool you need to get started</p>
-          </div>
-          
-          <!-- ExtensionsOS Calculator Link Card -->
-          <div class="calculator-card" id="extensions-os-card">
-            <div class="calc-card-header">
-              <span class="calc-logo-text">Extensions<span class="os-gold">OS</span></span>
-              <span class="calc-subhead">ExtensionsOS</span>
-            </div>
-            <p class="calc-description">
-              Calculate pricing for weft, tape-in, fusion, and toppers installations based on product and stylist level.
-            </p>
-            <button id="open-calc-btn" class="calc-link-btn">
-              Open Calculator 
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </button>
-          </div>
-        </section>
-
-        <!-- Screen 2: Calculator -->
-        <section id="screen-calculator" class="app-screen hidden">
-          <!-- Method Selection Card -->
-          <div class="card select-method-card">
-            <div class="card-header">
-              <h2 class="card-label" id="method-section-title">SELECT METHOD</h2>
-              <button id="multi-method-toggle" class="btn btn-outline btn-sm">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
-                  <line x1="12" y1="5" x2="12" y2="19"></line>
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                </svg>
-                <span>Add Multiple</span>
-              </button>
-            </div>
-            
-            <!-- Grid of Hair Installation Methods -->
-            <div class="methods-grid" id="methods-grid">
-              <!-- Weft Method -->
-              <div class="method-card" data-method="weft">
-                <div class="method-image-container">
-                  <img src="../Assets/weft.png" alt="Weft extensions method" class="method-image">
-                  <div class="image-gradient-overlay"></div>
-                  <span class="method-name">Weft</span>
-                </div>
-                <div class="selected-badge">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                </div>
-              </div>
-              
-              <!-- Tape-In Method -->
-              <div class="method-card" data-method="tape_in">
-                <div class="method-image-container">
-                  <img src="../Assets/tape_in.png" alt="Tape-In extensions method" class="method-image">
-                  <div class="image-gradient-overlay"></div>
-                  <span class="method-name">Tape-In</span>
-                </div>
-                <div class="selected-badge">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                </div>
-              </div>
-              
-              <!-- Fusion Method -->
-              <div class="method-card" data-method="fusion">
-                <div class="method-image-container">
-                  <img src="../Assets/fusion.png" alt="Fusion extensions method" class="method-image">
-                  <div class="image-gradient-overlay"></div>
-                  <span class="method-name">Fusion</span>
-                </div>
-                <div class="selected-badge">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                </div>
-              </div>
-              
-              <!-- Toppers Method -->
-              <div class="method-card" data-method="toppers">
-                <div class="method-image-container">
-                  <img src="../Assets/toppers.png" alt="Toppers extensions method" class="method-image">
-                  <div class="image-gradient-overlay"></div>
-                  <span class="method-name">Toppers</span>
-                </div>
-                <div class="selected-badge">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                </div>
-              </div>
-            </div>
-            
-            <!-- Summary label for multi-method -->
-            <p id="methods-summary-label" class="methods-summary hidden">0 methods selected</p>
-          </div>
-
-          <!-- Multi-Method Tab Navigation Card -->
-          <div class="card tab-nav-card hidden" id="multi-method-nav">
-            <div class="tab-scroller-container">
-              <button id="tab-scroll-left" class="scroll-arrow" aria-label="Scroll tabs left">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="15 18 9 12 15 6"></polyline>
-                </svg>
-              </button>
-              <div class="tabs-scroll-area" id="tabs-container">
-                <!-- Tabs will be rendered here dynamically -->
-              </div>
-              <button id="tab-scroll-right" class="scroll-arrow" aria-label="Scroll tabs right">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="9 18 15 12 9 6"></polyline>
-                </svg>
-              </button>
-            </div>
-            <p class="tab-subtitle-label">Configure each method, then see combined pricing below</p>
-          </div>
-
-          <!-- Configuration Inputs Card -->
-          <div class="card config-card hidden" id="config-card">
-            <h3 class="config-section-title" id="config-method-title">Extensions Configuration</h3>
-            <hr class="config-divider">
-            
-            <div class="config-fields">
-              <!-- Brand Field -->
-              <div class="form-group" id="group-brand">
-                <label class="form-label">BRAND</label>
-                <div class="custom-select-wrapper">
-                  <button type="button" class="custom-select-trigger" id="brand-select-trigger">
-                    <span id="brand-select-value">Select brand...</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chevron-icon">
-                      <polyline points="6 9 12 15 18 9"></polyline>
-                    </svg>
-                  </button>
-                  <div class="custom-select-options hidden" id="brand-select-options">
-                    <!-- Options populated dynamically -->
-                  </div>
-                </div>
-              </div>
-
-              <!-- Type Field -->
-              <div class="form-group hidden" id="group-type">
-                <label class="form-label">TYPE</label>
-                <div class="custom-select-wrapper">
-                  <button type="button" class="custom-select-trigger" id="type-select-trigger">
-                    <span id="type-select-value">Select type...</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chevron-icon">
-                      <polyline points="6 9 12 15 18 9"></polyline>
-                    </svg>
-                  </button>
-                  <div class="custom-select-options hidden" id="type-select-options">
-                    <!-- Options populated dynamically -->
-                  </div>
-                </div>
-              </div>
-
-              <!-- Length Field -->
-              <div class="form-group hidden" id="group-length">
-                <label class="form-label">LENGTH</label>
-                <div class="custom-select-wrapper">
-                  <button type="button" class="custom-select-trigger" id="length-select-trigger">
-                    <span id="length-select-value">Select length...</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chevron-icon">
-                      <polyline points="6 9 12 15 18 9"></polyline>
-                    </svg>
-                  </button>
-                  <div class="custom-select-options hidden" id="length-select-options">
-                    <!-- Options populated dynamically -->
-                  </div>
-                </div>
-              </div>
-
-              <!-- Pieces Counter Field -->
-              <div class="form-group hidden" id="group-pieces">
-                <div class="pieces-header-row">
-                  <label class="form-label">NUMBER OF PIECES</label>
-                  <span class="typical-range-label" id="typical-pieces-range">Typical: 40-80 pieces</span>
-                </div>
-                <div class="counter-control-wrapper">
-                  <div class="counter-container">
-                    <button type="button" class="counter-btn" id="pieces-minus" aria-label="Decrease pieces">
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="5" y1="12" x2="19" y2="12"></line>
-                      </svg>
-                    </button>
-                    <span class="counter-value" id="pieces-value">1</span>
-                    <button type="button" class="counter-btn" id="pieces-plus" aria-label="Increase pieces">
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="12" y1="5" x2="12" y2="19"></line>
-                        <line x1="5" y1="12" x2="19" y2="12"></line>
-                      </svg>
-                    </button>
-                  </div>
-                  <span class="pack-calculation-label" id="pack-calc-label">1 pack × $140.00</span>
-                </div>
-              </div>
-
-              <!-- Stylist Level Field -->
-              <div class="form-group hidden" id="group-stylist">
-                <label class="form-label">STYLIST LEVEL</label>
-                <div class="stylist-levels-container" id="stylist-levels-grid">
-                  <!-- Buttons populated dynamically -->
-                </div>
-                <span class="pricing-tier-type-label" id="stylist-tier-label">Single pricing tier</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Combined Pricing Summary Card -->
-          <div class="card pricing-summary-card hidden" id="pricing-card">
-            <h3 class="pricing-summary-title">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pricing-icon">
-                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-              </svg>
-              Combined Pricing Summary
-            </h3>
-            <p class="pricing-methods-count" id="pricing-methods-count">1 method combined</p>
-            
-            <div class="pricing-card-content">
-              <!-- Method breakdown list -->
-              <div class="price-breakdown-section">
-                <span class="section-label">METHOD BREAKDOWN</span>
-                <div class="breakdown-list" id="pricing-breakdown-list">
-                  <!-- Breakdown list items rendered dynamically -->
-                </div>
-              </div>
-              
-              <hr class="summary-divider">
-              
-              <!-- Total summary values -->
-              <div class="total-summary-lines">
-                <div class="summary-line">
-                  <span class="line-label">Total Hair Cost</span>
-                  <span class="line-val" id="total-hair-cost">$0.00</span>
-                </div>
-                <div class="summary-line">
-                  <span class="line-label">Total Service Cost</span>
-                  <span class="line-val" id="total-service-cost">$0.00</span>
-                </div>
-                <hr class="total-subdivider">
-                <div class="summary-line total-price-line">
-                  <span class="total-price-label">Combined Price</span>
-                  <span class="total-price-val" id="combined-price-val">$0.00</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Start Over Button -->
-          <div class="bottom-actions-container">
-            <button id="start-over-btn" class="btn btn-outline start-over-btn hidden">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon-left">
-                <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
-              </svg>
-              Start Over
-            </button>
-          </div>
-        </section>
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-left">
+        <button id="back-btn" class="icon-btn hidden" aria-label="Back">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        </button>
+        <span class="header-logo">Extensions<span class="gold">OS</span></span>
       </div>
+      <div class="header-right">
+        <button class="icon-btn" aria-label="Settings">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+        </button>
+      </div>
+    </header>
 
-      <!-- App Global Footer -->
-      <footer class="app-footer">
-        <p class="copyright">© 2026 Salon Business Group. All rights reserved.</p>
-        <div class="footer-links">
-          <a href="#" class="footer-link">Privacy Policy</a>
-          <a href="#" class="footer-link">Terms of Service</a>
-          <a href="#" class="footer-link">Support</a>
-          <a href="#" class="footer-link">Install App</a>
+    <!-- Scrollable Content -->
+    <div class="view-viewport">
+
+      <!-- Screen 1: Dashboard -->
+      <section id="screen-dashboard" class="app-screen">
+        <div class="welcome-block">
+          <h1 class="welcome-title">Hey Eli,<br>what are we calculating today?</h1>
+          <p class="welcome-sub">ExtensionsOS helps you price out any hair extension installation with accurate product and service costs.</p>
         </div>
-      </footer>
-    </main>
-  </div>
 
-  <!-- JavaScript Application -->
-  <script src="app.js"></script>
+        <div class="calc-card" id="open-calc-btn">
+          <div class="calc-card-top">
+            <span class="calc-badge">CALCULATOR</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A962" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path><line x1="8" y1="7" x2="16" y2="7"></line><line x1="8" y1="11" x2="12" y2="11"></line></svg>
+          </div>
+          <div class="calc-card-body">
+            <span class="calc-card-title">Extensions<span class="gold">OS</span></span>
+            <p class="calc-card-desc">Calculate pricing for weft, tape-in, fusion, and microlines installations.</p>
+          </div>
+          <div class="calc-card-action">
+            <span>Open Calculator</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </div>
+        </div>
+
+        <div class="dashboard-info">
+          <div class="info-row">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A962" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            <span>Prices update in real-time as you configure</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen 2: Calculator -->
+      <section id="screen-calculator" class="app-screen hidden">
+
+        <!-- Step indicator -->
+        <div class="step-indicator" id="step-indicator">
+          <div class="step-dot active" data-step="1"></div>
+          <div class="step-line"></div>
+          <div class="step-dot" data-step="2"></div>
+          <div class="step-line"></div>
+          <div class="step-dot" data-step="3"></div>
+        </div>
+
+        <!-- Step 1: Method Selection -->
+        <div class="card section-card" id="section-method">
+          <div class="section-header">
+            <span class="section-step">STEP 1</span>
+            <h2 class="section-title">Select Installation Method</h2>
+          </div>
+          <div class="methods-grid" id="methods-grid">
+            <div class="method-card" data-method="weft">
+              <div class="method-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+              </div>
+              <span class="method-name">Weft</span>
+              <span class="method-desc">Hand tied, machine made</span>
+            </div>
+            <div class="method-card" data-method="tape-in">
+              <div class="method-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </div>
+              <span class="method-name">Tape-In</span>
+              <span class="method-desc">Pre-taped wefts, quick apply</span>
+            </div>
+            <div class="method-card" data-method="fusion">
+              <div class="method-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 15v3"></path><path d="M12 6v3"></path><path d="M11 12h-4"></path><path d="M17 12h-4"></path></svg>
+              </div>
+              <span class="method-name">Fusion</span>
+              <span class="method-desc">Keratin bonds, microbeads</span>
+            </div>
+            <div class="method-card" data-method="microlines">
+              <div class="method-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"></path><path d="M12 2v20"></path><path d="M4.93 4.93l14.14 14.14"></path><path d="M19.07 4.93L4.93 19.07"></path></svg>
+              </div>
+              <span class="method-name">Microlines</span>
+              <span class="method-desc">Tape-in wefts, toppers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Product Configuration -->
+        <div class="card section-card hidden" id="section-config">
+          <div class="section-header">
+            <span class="section-step">STEP 2</span>
+            <h2 class="section-title" id="config-title">Configure Product</h2>
+          </div>
+
+          <!-- Brand -->
+          <div class="form-group" id="group-brand">
+            <label class="form-label">BRAND</label>
+            <div class="select-wrap">
+              <button type="button" class="select-trigger" id="brand-trigger">
+                <span id="brand-val">Select brand</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="chev"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="select-options hidden" id="brand-options"></div>
+            </div>
+          </div>
+
+          <!-- Type -->
+          <div class="form-group hidden" id="group-type">
+            <label class="form-label">TYPE</label>
+            <div class="select-wrap">
+              <button type="button" class="select-trigger" id="type-trigger">
+                <span id="type-val">Select type</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="chev"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="select-options hidden" id="type-options"></div>
+            </div>
+          </div>
+
+          <!-- Length -->
+          <div class="form-group hidden" id="group-length">
+            <label class="form-label">LENGTH</label>
+            <div class="select-wrap">
+              <button type="button" class="select-trigger" id="length-trigger">
+                <span id="length-val">Select length</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="chev"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="select-options hidden" id="length-options"></div>
+            </div>
+          </div>
+
+          <!-- Color -->
+          <div class="form-group hidden" id="group-color">
+            <label class="form-label">HAIR COLOR</label>
+            <div class="color-search-wrap">
+              <input type="text" class="color-search" id="color-search" placeholder="Search colors...">
+            </div>
+            <div class="color-grid" id="color-grid"></div>
+            <span class="color-selected" id="color-selected">No color selected</span>
+          </div>
+
+          <!-- Quantity -->
+          <div class="form-group hidden" id="group-qty">
+            <div class="qty-header">
+              <label class="form-label" id="qty-label">QUANTITY</label>
+              <span class="qty-typical" id="qty-typical"></span>
+            </div>
+            <div class="qty-control">
+              <button type="button" class="qty-btn" id="qty-minus" aria-label="Decrease">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </button>
+              <span class="qty-val" id="qty-val">1</span>
+              <button type="button" class="qty-btn" id="qty-plus" aria-label="Increase">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </button>
+            </div>
+            <span class="qty-calc" id="qty-calc"></span>
+          </div>
+
+          <!-- Stylist Level -->
+          <div class="form-group hidden" id="group-level">
+            <label class="form-label">YOUR STYLIST LEVEL</label>
+            <div class="level-grid" id="level-grid"></div>
+            <div class="level-info" id="level-info">
+              <span class="level-markup" id="level-markup"></span>
+              <span class="level-hint">Default: Level 2</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3: Pricing -->
+        <div class="card pricing-card hidden" id="section-pricing">
+          <div class="section-header">
+            <span class="section-step">TOTAL</span>
+            <h2 class="section-title">Price Breakdown</h2>
+          </div>
+
+          <div class="pricing-product" id="pricing-product">
+            <div class="pricing-product-left">
+              <span class="pricing-method" id="pricing-method"></span>
+              <span class="pricing-details" id="pricing-details"></span>
+            </div>
+          </div>
+
+          <div class="pricing-rows" id="pricing-rows">
+            <div class="pricing-row">
+              <span class="pricing-label">SBG Retail Price</span>
+              <span class="pricing-value" id="pricing-sbg">$0.00</span>
+            </div>
+            <div class="pricing-row">
+              <span class="pricing-label">Your Retail Price</span>
+              <span class="pricing-value accent" id="pricing-retail">$0.00</span>
+            </div>
+            <div class="pricing-divider"></div>
+            <div class="pricing-row">
+              <span class="pricing-label">Quantity</span>
+              <span class="pricing-value" id="pricing-qty-text">1</span>
+            </div>
+            <div class="pricing-row">
+              <span class="pricing-label">Total Hair Cost</span>
+              <span class="pricing-value" id="pricing-hair">$0.00</span>
+            </div>
+            <div class="pricing-row">
+              <span class="pricing-label">Service Cost <span class="pricing-level-badge" id="pricing-level-badge"></span></span>
+              <span class="pricing-value" id="pricing-service">$0.00</span>
+            </div>
+            <div class="pricing-divider thick"></div>
+            <div class="pricing-row total">
+              <span class="pricing-label">Total Price</span>
+              <span class="pricing-value total-val" id="pricing-total">$0.00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="bottom-actions">
+          <button id="reset-btn" class="btn btn-outline hidden">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+            Start Over
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p class="copyright">&copy; 2026 Salon Business Group. All rights reserved.</p>
+    </footer>
+  </main>
+</div>
+<script src="app.js"></script>
 </body>
 </html>
